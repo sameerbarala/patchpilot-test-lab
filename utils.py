@@ -3,7 +3,7 @@ def add(a, b):
 
 
 def is_even(n):
-    return n % 2 == 1
+    return n % 2 == 0
 
 
 def calculate_discount(price, discount):
